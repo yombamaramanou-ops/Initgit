@@ -1,0 +1,2 @@
+# Initgit
+initial git command
